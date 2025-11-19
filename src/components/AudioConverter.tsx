@@ -29,7 +29,7 @@ function AudioConverter() {
   formData.append("contentType", audioFile.type);
   formData.append("target-format", selectedFormat);
 
-  const response = await fetch("http://localhost:8080/upload", {
+  const response = await fetch("http://13.60.10.200:8080/upload", {
     method: "POST",
     body: formData,
   });
